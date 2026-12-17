@@ -1,44 +1,39 @@
-# Hi, I'm Lucas 👋
+# Hi, I'm Lucas Dutra Mendes 👋
 
-### Electronics Engineer | Data Scientist | Data Engineer
+**Electronics Engineer | Data Engineering & Cloud | Data Science**
 
-I'm an Electronics Engineer with a background in Data Science and Machine Learning, currently focusing on Data Engineering and Cloud technologies.
+Technical Support Specialist at OPTEL Group with experience in technical troubleshooting, system integrations and pharmaceutical serialization. I hold a degree in Electronics Engineering and a postgraduate specialization in Data Science and Machine Learning, and am building my expertise in Data Engineering and cloud data platforms.
 
-### 🚀 Currently Focusing On
+## Technical skills
 
-- SQL
-- Azure Data Engineering
-- Data Pipelines
-- Data Warehousing
-- Python
-- Cloud Data Platforms
+- **Data engineering:** SQL Server, T-SQL, Python, Azure fundamentals, data modeling and data pipelines (in development)
+- **Data science:** Python, R, statistics, regression and machine learning
+- **Infrastructure:** Linux, Docker, Git and GitHub
 
-### 🛠️ Technologies
+## Featured repositories
 
-**Data Engineering**
-- SQL Server
-- Azure
-- Python
+| Repository | Focus |
+|---|---|
+| [SQL Server](https://github.com/LucasDutraMendes/SQL) | 12 modules — T-SQL, analytical queries, stored procedures, indexing and performance |
+| [Data Science with Python](https://github.com/LucasDutraMendes/Data-Science-Python) | Statistical modeling, data preprocessing and machine learning |
+| [Data Science with R](https://github.com/LucasDutraMendes/Data-Science-R) | Applied statistics, machine learning and a [life expectancy capstone](https://github.com/LucasDutraMendes/Data-Science-R/tree/main/Life-Expectancy-Capstone) |
 
-**Data Science**
-- Python
-- R
-- Machine Learning
-- Statistics
+## Education
 
-### 🎓 Education
+- Postgraduate specialization in Data Science & Machine Learning — USP/ESALQ
+- Electronics Engineering — UNISANTA
+- Electronics Technician and IT Development Technician — ETEC Santos
 
-- IT Technician
-- Electronics Technician
-- Electronics Engineering
-- Postgraduate Specialization in Data Science & Machine Learning
+## Certifications
 
-### 📂 Projects
+- CompTIA Linux+
+- LPI Linux Essentials
+- Microsoft Certified: Azure Data Fundamentals (DP-900)
 
-- [SQL](https://github.com/LucasDutraMendes/SQL)
-- [Data Science - Python](https://github.com/LucasDutraMendes/Data-Science-Python)
-- [Data Science - R](https://github.com/LucasDutraMendes/Data-Science-R)
+## Languages
 
-### 📫 Contact
+English • Portuguese • Spanish • Italian
+
+## Contact
 
 [LinkedIn](https://www.linkedin.com/in/lucasdutramendes/)
