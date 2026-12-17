@@ -26,7 +26,7 @@ Technical Support Specialist at OPTEL Group with experience in technical trouble
 
 ## Certifications
 
-- CompTIA Linux+
+- CompTIA A+ & Linux+
 - LPI Linux Essentials
 - Microsoft Certified: Azure Data Fundamentals (DP-900)
 
