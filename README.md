@@ -14,6 +14,7 @@ Technical Support Specialist at OPTEL Group with experience in technical trouble
 
 | Repository | Focus |
 |---|---|
+| [Azure Data Engineering](https://github.com/LucasDutraMendes/Azure-Data-Engineering) | Olist e-commerce data lake — ADLS Gen2 and medallion architecture; pipelines in development |
 | [SQL Server](https://github.com/LucasDutraMendes/SQL) | 12 modules — T-SQL, analytical queries, stored procedures, indexing and performance |
 | [Data Science with Python](https://github.com/LucasDutraMendes/Data-Science-Python) | Statistical modeling, data preprocessing and machine learning |
 | [Data Science with R](https://github.com/LucasDutraMendes/Data-Science-R) | Applied statistics, machine learning and a [life expectancy capstone](https://github.com/LucasDutraMendes/Data-Science-R/tree/main/Life-Expectancy-Capstone) |
